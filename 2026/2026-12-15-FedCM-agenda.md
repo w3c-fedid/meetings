@@ -2,7 +2,7 @@
 
 ## Logistics
 
-The FedID WG call will be held at 15:00 UTC.
+The FedID WG call will be held at 16:00 UTC.
 
 
 * We are using Zoom for the meeting.
